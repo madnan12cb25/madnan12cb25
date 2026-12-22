@@ -8,8 +8,8 @@ role-based access, and the operational consoles that teams use every day.
 ### 🛠 What I work with
 
 - **Languages:** TypeScript · JavaScript · SQL
-- **Backend:** Node.js · NestJS · Prisma · PostgreSQL · REST / OpenAPI
-- **Frontend:** React · Storybook · SCSS
+- **Frontend:** React · Next.js · HTML5 · CSS3 · SCSS · Tailwind CSS · Material UI · Bootstrap · Storybook
+- **Backend:** Node.js · NestJS · Express.js · Prisma · PostgreSQL · REST / OpenAPI
 - **Tooling:** Nx monorepos · Webpack · Jest · Playwright · ESLint
 - **Cloud & payments:** AWS (ECS, Lambda, RDS, Secrets Manager) · Terraform · Stripe · Firebase Auth
 
